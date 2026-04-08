@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Comparador de Tasas TNA | Portfolio FinTech</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>💰 Comparador de Inversiones</h1>
+        <p>Analiza rendimientos de Plazo Fijo en tiempo real</p>
+    </header>
+
+    <main class="container">
+        <section class="calculator-card">
+            <h2>Simula tu inversión</h2>
+            <div class="input-group">
+                <label for="monto">Monto a invertir ($)</label>
+                <input type="number" id="monto" placeholder="Ej: 100000" min="0">
+            </div>
+            <div class="input-group">
+                <label for="dias">Plazo (días)</label>
+                <input type="number" id="dias" value="30" min="30">
+            </div>
+            <button id="btn-calcular" class="btn-primary">Comparar Tasas</button>
+        </section>
+
+        <section class="results-section">
+            <table id="tabla-tasas">
+                <thead>
+                    <tr>
+                        <th>Banco / Entidad</th>
+                        <th>TNA (%)</th>
+                        <th>Intereses Ganados</th>
+                        <th>Monto Total</th>
+                    </tr>
+                </thead>
+                <tbody id="resultado-body">
+                    <tr>
+                        <td colspan="4" class="text-center">Ingresa los datos para comparar</td>
+                    </tr>
+                <script src="script.js"></script>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Desarrollado por Rodrigo Casas | Data Science & Web Dev</p>
+    </footer>
+</body>
+</html>
